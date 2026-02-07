@@ -1,0 +1,15 @@
+{
+  "name": "queue-launcher",
+  "version": "1.0.0",
+  "description": "Automatically launch a website at a precise time to join an online queue",
+  "main": "queue-launcher.js",
+  "scripts": {
+    "start": "node queue-launcher.js"
+  },
+  "keywords": ["queue", "launcher", "timing", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "open": "^10.0.3"
+  }
+}
